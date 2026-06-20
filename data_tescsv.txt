@@ -1,0 +1,26 @@
+Pecenongan,62812345678,0.85
+Tangerang,62878901234,0.90
+
+Pecenongan	6287882518654
+Tangerang	62895347044850
+Kebayoran Lama	
+Ciputat	
+Latumenten	
+Balaraja	
+Jatinegara	
+Jatiwaringin	
+Raden Inten	
+Bekasi	
+Lebak	
+Kiara Condong	
+Dewi Sartika	
+Pasar Minggu	
+Mampang	
+Bintaro	
+Cinere	
+Cipondoh	
+Cilegon	
+Cimindi	
+Gatot Subroto	
+Serang	
+Bandar Jaya	
